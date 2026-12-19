@@ -7,6 +7,11 @@
 	"authors": [
 		"Elijah"
 	],
+	"contact": {
+		"homepage": "https://github.com/ElijahsWorld/realistic-weather-and-maritime",
+		"sources": "https://github.com/ElijahsWorld/realistic-weather-and-maritime",
+		"issues": "https://github.com/ElijahsWorld/realistic-weather-and-maritime/issues"
+	},
 	"license": ["CC0-1.0", "LicenseRef-Pixabay-Content-License"],
 	"icon": "assets/puget_drizzle/icon.png",
 	"environment": "client",

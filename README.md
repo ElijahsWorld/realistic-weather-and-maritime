@@ -9,6 +9,38 @@ temperatures, gray skies or sunshine, wet spells and dry breaks, drizzle, downpo
 and fog, all driven by real climate normals.
 
 <!-- Screenshots go here. Drag images into this file on GitHub to add them. -->
+<img width="1920" height="1014" alt="2026-12-12_13 04 49" src="https://github.com/user-attachments/assets/d69aa40a-d1c9-45cd-a7f4-849716937862" />
+<img width="1920" height="1014" alt="2026-12-18_20 44 33" src="https://github.com/user-attachments/assets/bfadd26c-927d-4dd9-b9ce-80041d9e362a" />
+<img width="1920" height="1014" alt="2026-12-19_05 50 06" src="https://github.com/user-attachments/assets/acd0ad65-887c-441e-a5fd-4c25d3cea79a" />
+<img width="1920" height="1014" alt="2026-12-19_05 45 27" src="https://github.com/user-attachments/assets/94c7e269-3583-42d3-b97e-3e8d739c94e4" />
+<img width="1920" height="1014" alt="2026-12-19_05 41 43" src="https://github.com/user-attachments/assets/8a719027-3cc5-4302-b8b4-f4db320caa57" />
+<img width="1920" height="1014" alt="2026-12-16_20 31 27" src="https://github.com/user-attachments/assets/fb943636-695c-48b8-adcb-bc70601d7f30" />
+<img width="1920" height="1014" alt="2026-12-17_17 50 47" src="https://github.com/user-attachments/assets/dda65f0c-4c40-4755-8c9b-c33d4881a880" />
+<img width="1920" height="1014" alt="2026-12-17_01 05 55" src="https://github.com/user-attachments/assets/ed4dc85e-e6e7-427c-ad60-cf2afd3b4482" />
+<img width="1920" height="1014" alt="2026-12-17_01 06 16" src="https://github.com/user-attachments/assets/298fc647-8df8-4325-9aa4-142d491eebd9" />
+<img width="1920" height="1014" alt="2026-12-18_19 17 22" src="https://github.com/user-attachments/assets/f6100d94-588a-4a44-be34-18bb00c98626" />
+<img width="1920" height="1014" alt="2026-12-17_19 45 46" src="https://github.com/user-attachments/assets/e496b341-4ba7-4a6b-8985-2e1e43a59ff6" />
+<img width="1920" height="1014" alt="2026-12-17_19 44 54" src="https://github.com/user-attachments/assets/70e1a5a2-8b78-46ad-9d20-2fa50be2e120" />
+<img width="1920" height="1014" alt="2026-12-17_19 36 50" src="https://github.com/user-attachments/assets/bcc43f02-6f61-4a3d-ab57-ce51636bd9dc" />
+<img width="1920" height="1014" alt="2026-12-17_19 10 16" src="https://github.com/user-attachments/assets/ec9aa484-384c-4a94-89ab-4c2ebff730f0" />
+<img width="1920" height="1014" alt="2026-12-19_05 23 05" src="https://github.com/user-attachments/assets/c04d86cc-fb1a-48e0-a294-ebc715c7a5f1" />
+<img width="1920" height="1014" alt="2026-12-19_05 22 42" src="https://github.com/user-attachments/assets/e9c04e70-cb83-47df-8d0e-f9f9b73dfbcc" />
+<img width="1920" height="1014" alt="2026-12-19_05 23 25" src="https://github.com/user-attachments/assets/6113addc-ac4b-4290-b153-7853f02a35e4" />
+<img width="1920" height="1014" alt="2026-12-19_05 29 45" src="https://github.com/user-attachments/assets/6f88c0bc-ac66-41d3-958a-affe1b79f125" />
+<img width="1920" height="1014" alt="2026-12-19_05 28 35" src="https://github.com/user-attachments/assets/52748bcf-0c36-44bf-81f7-2241418015f8" />
+<img width="1920" height="1014" alt="2026-12-19_05 24 42" src="https://github.com/user-attachments/assets/70fa2be0-7946-4cd4-88d9-e906dacc97f3" />
+<img width="1920" height="1014" alt="2026-12-19_05 24 07" src="https://github.com/user-attachments/assets/7aab2f12-8b8b-48d8-89be-7730a2c880a8" />
+<img width="1920" height="1014" alt="2026-12-19_05 30 52" src="https://github.com/user-attachments/assets/05abaed5-0a7e-4bd2-810c-9958660df40a" />
+<img width="1920" height="1014" alt="2026-12-19_05 36 09" src="https://github.com/user-attachments/assets/a3168e5b-031f-48b6-9c6a-8ef88436186a" />
+<img width="1920" height="1014" alt="2026-12-19_05 35 25" src="https://github.com/user-attachments/assets/a0a5f7f1-e9eb-4f54-b36d-a708d32674f4" />
+<img width="1920" height="1014" alt="2026-12-19_05 50 06" src="https://github.com/user-attachments/assets/12f22162-7ed1-4cdc-bd03-e264f30425bd" />
+<img width="1920" height="1014" alt="2026-12-19_05 45 27" src="https://github.com/user-attachments/assets/93e78ae7-781a-490a-87eb-441e9550f08d" />
+<img width="1920" height="1014" alt="2026-12-19_05 41 43" src="https://github.com/user-attachments/assets/325076ae-bbe6-4fac-b2e4-a33acfef8e90" />
+
+
+
+
+
 
 ## What's in here
 

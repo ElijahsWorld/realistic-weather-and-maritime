@@ -1,0 +1,17 @@
+# Gradle and build output
+.gradle/
+build/
+out/
+run/
+*.class
+
+# The Iris jar the mod compiles against (download it yourself, see README)
+realistic-weather-and-maritime/libs/
+
+# Editors and OS clutter
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

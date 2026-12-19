@@ -1,0 +1,178 @@
+{
+  "rain.r0_20": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:rain/r0_20",
+        "stream": true
+      }
+    ]
+  },
+  "rain.r20_40": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:rain/r20_40",
+        "stream": true
+      }
+    ]
+  },
+  "rain.r40_60": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:rain/r40_60",
+        "stream": true
+      }
+    ]
+  },
+  "rain.r60_100": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:rain/r60_100",
+        "stream": true
+      }
+    ]
+  },
+  "rain.indoor": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:rain/indoor",
+        "stream": true
+      }
+    ]
+  },
+  "vanilla_rain": {
+    "sounds": [
+      "minecraft:ambient/weather/rain1",
+      "minecraft:ambient/weather/rain2",
+      "minecraft:ambient/weather/rain3",
+      "minecraft:ambient/weather/rain4"
+    ]
+  },
+  "vanilla_rain_above": {
+    "sounds": [
+      "minecraft:ambient/weather/rain1",
+      "minecraft:ambient/weather/rain2",
+      "minecraft:ambient/weather/rain3",
+      "minecraft:ambient/weather/rain4"
+    ]
+  },
+  "ambient.rivers_and_swamps": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:ambient/rivers_and_swamps",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.swamps_night": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:ambient/swamps_night",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.mountain_wind": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:ambient/mountain_wind",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.waves": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:ambient/waves",
+        "stream": true
+      }
+    ]
+  },
+  "bird.crow": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:birds/crow1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/crow2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/crow3",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/crow4",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/crow5",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "bird.raven": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:birds/raven1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/raven2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/raven3",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/raven4",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/raven5",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/raven6",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/raven7",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/raven8",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "puget_drizzle:birds/raven9",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "bird.gull": {
+    "sounds": [
+      {
+        "name": "puget_drizzle:birds/gull1",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "puget_drizzle:birds/gull2",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "puget_drizzle:birds/gull3",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "puget_drizzle:birds/gull4",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "puget_drizzle:birds/gull5",
+        "attenuation_distance": 40
+      }
+    ]
+  }
+}

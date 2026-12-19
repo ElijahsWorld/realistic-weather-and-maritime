@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "puget_drizzle",
+	"version": "${version}",
+	"name": "Realistic Weather and Maritime",
+	"description": "Client-side weather from real places around the world: a forecast with seasons, wet spells and dry breaks, squalls, fog, snow, particle rain and real rain sounds, a ship's clock with weather advisories, a held lantern, and boat waves. Made to go with the Puget Overcast shader pack. Only changes your own game.",
+	"authors": [
+		"Elijah"
+	],
+	"license": ["CC0-1.0", "LicenseRef-Pixabay-Content-License"],
+	"icon": "assets/puget_drizzle/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"net.pugetovercast.drizzle.PugetDrizzleClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"mixins": [
+		{
+			"config": "puget_drizzle.mixins.json",
+			"environment": "client"
+		},
+		{
+			"config": "puget_drizzle.iris.mixins.json",
+			"environment": "client"
+		},
+		{
+			"config": "puget_drizzle.lantern.mixins.json",
+			"environment": "client"
+		}
+	],
+	"suggests": {
+		"iris": "*"
+	}
+}

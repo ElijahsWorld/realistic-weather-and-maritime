@@ -1,0 +1,4 @@
+{
+  "weather.rain":       { "replace": true, "sounds": [ { "name": "puget_drizzle:silence", "volume": 0.01 } ] },
+  "weather.rain.above": { "replace": true, "sounds": [ { "name": "puget_drizzle:silence", "volume": 0.01 } ] }
+}

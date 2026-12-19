@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "net.pugetovercast.drizzle.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HumanoidModelLanternMixin",
+    "ItemInHandLanternMixin",
+    "FirstPersonLanternMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

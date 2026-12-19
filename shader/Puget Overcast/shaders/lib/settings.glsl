@@ -3,18 +3,18 @@
 // Clouds
 #define CLOUD_BASE 260 //[120 140 150 160 170 180 190 200 220 240 260]
 #define CLOUD_THICKNESS 220 //[80 100 120 150 180 220]
-#define CLOUD_COVERAGE 0.85 //[0.00 0.10 0.20 0.30 0.40 0.50 0.60 0.70 0.75 0.80 0.85 0.90 0.95 1.00]
+#define CLOUD_COVERAGE 0.50 //[0.00 0.10 0.20 0.30 0.40 0.50 0.60 0.70 0.75 0.80 0.85 0.90 0.95 1.00]
 #define CLOUD_STEPS 48 //[12 16 24 32 48]
 #define CLOUD_SPEED 1.5 //[0.0 0.5 1.0 1.5 2.0 3.0]
-#define CLOUD_DARKNESS 1.2 //[0.6 0.8 1.0 1.2 1.4 1.6 1.8 2.0 2.25 2.5]
+#define CLOUD_DARKNESS 1.6 //[0.6 0.8 1.0 1.2 1.4 1.6 1.8 2.0 2.25 2.5]
 #define CLOUD_GLOW 3.0 //[0.0 0.5 1.0 1.5 2.0 2.5 3.0]
-#define SCUD_CLOUDS 1.5 //[0.0 0.5 1.0 1.5 2.0]
+#define SCUD_CLOUDS 1.0 //[0.0 0.5 1.0 1.5 2.0]
 #define HIGH_CLOUDS 1.0 //[0.0 0.5 1.0 1.5]
 #define STORM_DECK 1.0 //[0.0 0.5 1.0 1.5]
 #define HORIZON_LIGHT 0.0 //[0.0 0.5 1.0 1.5 2.0]
 #define RAIN_CURTAINS 0.0 //[0.0 0.5 1.0 1.5 2.0]
 #define SQUALL_VIEW 2500 //[1500 2000 2500 3000 4000 5000]
-#define SQUALL_DRAMA 1.0 //[0.5 0.75 1.0 1.25 1.5 2.0]
+#define SQUALL_DRAMA 2.0 //[0.5 0.75 1.0 1.25 1.5 2.0]
 
 // Fog and mist
 #define MIST_DENSITY 0.0 //[0.0 0.5 1.0 1.5 2.0 3.0]
@@ -66,8 +66,8 @@
 #define EXPOSURE 0.8 //[0.6 0.8 1.0 1.2 1.4 1.6]
 #define SATURATION 0.90 //[0.60 0.70 0.80 0.85 0.90 1.00 1.10]
 #define COOL_TINT 2.0 //[0.0 0.5 1.0 1.5 2.0]
-#define FILM_GRAIN 0.4 //[0.0 0.2 0.4 0.7 1.0 2.0]
-#define VIGNETTE 1.0 //[0.0 0.5 1.0 1.5]
+#define FILM_GRAIN 0.0 //[0.0 0.2 0.4 0.7 1.0 2.0]
+#define VIGNETTE 1.5 //[0.0 0.5 1.0 1.5]
 
 // Shoreline map size (blocks): 128 wide, 64 tall, centred on the camera
 #define SHORE_VOXEL_SIZE ivec3(128, 64, 128)

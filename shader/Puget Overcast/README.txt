@@ -1,4 +1,4 @@
-Puget Overcast v25.7
+Puget Overcast v25.8
 An original overcast shader pack for Iris, made for Elijah.
 Western Washington winter skies: a low, heavy stratocumulus deck, constant maritime mist,
 radiation fog that settles in valleys overnight and burns off in the afternoon,
@@ -139,101 +139,199 @@ v14.5: The ocean seen through stained glass gets its fog and rain haze like ever
 v14.6: Stained glass draws into its own layer laid over the finished scene, so it tints the ocean and everything else behind it; rain just outside a window still shows through.
 v14.7: Glass keeps its own depth (no static); rain checks for itself: hidden behind solid blocks and the glass's solid border, but seen through the clear part of stained glass at any distance.
 v14.8: Squalls are 5x larger in both directions, 5x farther apart and last 3x longer (40 minutes). Needs Realistic Weather and Maritime 1.11.0 so the storms you see match the rain you get.
+
 v14.9: wet ground no longer reflects the item in your hand.
+
 v15.0: Late Sunrise (Lighting screen, default 30 min): dawn comes just after you wake at 6 AM by the ship's clock. Sunset unchanged.
+
 v15.1: Valley Fog is now called Morning Fog. Defaults: Morning Fog 3.0, height 90.
+
 v15.2: Squalls you can see coming. The wall of rain shows from up to 6 km away (was 2.2), darker slate blue with sweeping sheets, and the storm casts a shadow across land and sea ahead of it. New Squall Drama setting (Clouds screen).
+
 v15.3: Up close, under the storm cloud, the squall wall turns into a pale gray curtain instead of fading into the dark.
+
 v15.4: Squalls last 80 minutes (was 40) and stay at full strength for about an hour, so one you see coming reaches you instead of dying out on the way. Needs Realistic Weather and Maritime 1.13.2.
+
 v15.5: The rain sheets inside a squall are fixed in the world, so flying through one no longer shows gray lines across the screen.
+
 v15.6: The dark storm cloud only leads a squall by a short shelf, so the rain arrives soon after the sky goes dark.
+
 v15.7: The light outskirts of a squall no longer build a gray wall all around you; the wall is where it really pours.
+
 v15.8: Squall rain past the edge of the loaded world stands on the ground at its real distance instead of as a wall on the rim of the world.
+
 v15.9: No more gray ring below the horizon from up high: the world past the loaded chunks (sea or land) carries on flat to eye level and fades into the haze.
+
 v16.0: Distant squalls are a solid wall instead of tall gray stripes along the horizon.
+
 v16.1: Squall walls are even past about 100 blocks: no gray stripes at any distance.
+
 v16.2: No vertical gray streaks in the fog at the edge of the render distance.
+
 v16.3: The sea and land past the render distance blend smoothly around the horizon instead of in streaky wedges.
+
 v16.4: A squall's fog closes in the moment you pass the edge of its wall (with Realistic Weather and Maritime 1.13.4 the rain starts there too).
+
 v16.5: Squall rain is about 3x thicker, so the wall swallows the land right at its edge.
+
 v16.6: Squalls reach full downpour within a few dozen blocks of their edge on every side. Needs Realistic Weather and Maritime 1.13.5.
+
 v16.7: Squalls move half as fast (about 2.5 blocks a second) and the rain wall is 20% darker. Needs Realistic Weather and Maritime 1.13.6.
+
 v16.8: No more rings in the squall haze around you.
+
 v16.9: Squall edges measured finely where they fall between steps: no rings and no screen noise.
+
 v17.0: Squall rain is many times cheaper to draw (each ray checks only the squalls near it), so the frame rate holds at a squall's edge.
+
 v17.1: The dark squall cloud ends where its rain begins, so the wall hangs right from it.
+
 v17.2: The squall rain reaches right up into the cloud base: no gap between the wall and the cloud.
+
 v17.3: Squall walls show broad vertical curtains of heavier and lighter rain instead of faint rings.
+
 v17.4: Inside a squall the downpour hides the sky too.
+
 v17.5: Fixed squall rain going missing overhead (and the sky showing through) when many squalls are about.
+
 v17.6: Squalls have their own fog (it used to ride on the Mist setting, which defaults to 0): inside one, the sky and distant land are hidden.
+
 v17.7: Squalls have lobed, changing outlines instead of clean ellipses, and their rain pours raggedly out of the cloud instead of stopping at a flat top. Needs Realistic Weather and Maritime 1.14.1.
+
 v17.8: With squalls about, the heavy black rolls of cloud belong to the squalls (over their rain); the rest of the deck stays a softer rainy gray.
+
 v17.9: Squalls back to their original size (a fifth of before), seen from up to 2.5 km. Needs Realistic Weather and Maritime 1.14.2.
+
 v18.0: Far squall rain melts into the horizon haze instead of ending in a ring around you.
+
 v18.1: The squall cloud has exactly the rain's outline and edge at its front and sides; the rain reaches up into the cloud, darkening to its color, with no gap.
+
 v18.2: No horizontal bars where the squall rain rises into the cloud.
+
 v18.3: The squall cloud (and scud under it) is looked up exactly at every step: no bands across the sky.
+
 v18.4: The squall rain thins away gradually as it rises toward the cloud, so there are no bands where the deck has gaps.
+
 v18.5: The squall cloud's edge blends over about 150 blocks in the deck: no stepped layers in the sky.
+
 v18.6: The rain texture inside a squall no longer changes with height, so no horizontal layers looking up through the wall.
+
 v18.7: Looking up through a squall, the rain is an even gray: its curtains no longer show as bands across the sky.
+
 v18.8: Squalls are rounder (about 1.5 times as wide as deep, not 4) and a little bigger. Needs Realistic Weather and Maritime 1.14.3.
+
 v18.9: Every step through a squall is sampled the same way: no horizontal bands.
+
 v19.0: The cloud deck's step length changes smoothly with the viewing angle: no straight horizontal lines across the sky.
+
 v19.1: The 3D cloud texture is tilted so its grid no longer shows as horizontal slices stacked up through the cloud.
+
 v19.2: Troubleshooting screen with switches for the squall rain wall, squall cloud, cloud deck and squall fog.
+
 v19.3: Smooth gradients no longer band: an always-on invisible dither in the final image, and the cloud and rain layer stores sky transparency more precisely.
+
 v19.4: No thin bright arcs across squall walls (steps through the rain also look at their middle). Cloud Coverage goes down to 0.
+
 v19.5: Cloud Coverage 0 is really clear (squalls still bring their own cloud). Troubleshooting: Rain Wall Full Res switch.
+
 v19.6: The squall rain, cloud deck and scud no longer stop early at 98% opaque, which left faint rings across smooth gradients.
+
 v19.7: Squall walls stand at full strength up to just under the cloud and only partly fade into the distance, so they hide the sky behind them.
+
 v19.8: Scud behind a squall no longer shows through its rain wall.
+
 v19.9: The cloud over squalls is half as bright, with a wider ring of dark storm cloud around each, and its thin spots still glow.
+
 v20.0: Squall clouds stay dark: only their thinnest spots glow, and softer.
+
 v20.1: Much darker, thicker storm cloud over and around squalls.
+
 v20.2: Every squall comes at full strength; the Squalls slider only picks how many. Needs Realistic Weather and Maritime 1.14.5.
+
 v20.3: Squalls 2.5x bigger and 2.5x farther apart, seen from up to 5 km. Needs Realistic Weather and Maritime 1.15.0.
+
 v20.4: Ragged squall outlines (finer bumps and notches on top of the broad lobes). Needs Realistic Weather and Maritime 1.15.1.
+
 v20.5: Squall outlines without the finest bumps (they turned blocky at a distance); squall cloud 20% lighter. Needs Realistic Weather and Maritime 1.15.2.
+
 v20.6: Waterfalls and the sides of flowing water are dark, reflective water all the way down, like the wall just above the sea.
+
 v20.7: Only sea-level water swells, so waterfalls by the shore keep their tops and sides joined.
+
 v20.8: The foot of a waterfall stays joined to the water above it.
+
 v20.9: Water walls overlap a hair, so inside corners of waterfalls show no black crack.
+
 v21.0: Squalls much cheaper to draw: everything about the squalls near you is worked out once a frame into a small table (new prepare pass) instead of for every pixel, and their ragged outlines use a few multiplies instead of an arctangent and five sines. Same look.
+
 v21.1: Crisp block edges near squalls: the half-res rain and cloud layer is upscaled using only samples at the same distance, from a fixed pixel (no shimmer).
+
 v21.2: Ice counts as shoreline: drawn with the solid blocks, so swells calm and foam against it.
+
 v21.3: Water a block above the sea keeps its waves but joins water above it at full-height corners; no foam on it.
+
 v21.4: No foam on water a block above the sea even when a trough lowers it.
+
 v21.5: Waterfalls reflect by the way they face: face on you see the cliff through them.
+
 v21.6: Waterfalls reflect at most about 40% and stay partly see-through from every angle.
+
 v22.0: Far land: with Realistic Weather and Maritime 1.16, the land you have explored carries on past your render distance as hazy hills and coastlines, out to about 4 km (Fog settings: Far Land, Far Land Haze).
+
 v22.1: Far land is gray by default (Far Land Color slider brings its colors back).
+
 v22.2: Far land sits deeper in the haze: hazy from the start, and thicker with distance.
+
 v22.3: Squall View Distance (Clouds screen, default 2500 blocks): farther squalls fade out of sight, rain and dark cloud alike.
+
 v22.4: Snow: where it snows (cold biomes, high peaks) the ground stays dry, no rain rings, and Realistic Weather and Maritime snowflakes show bright white.
+
 v23.0: Sunny days: with Realistic Weather and Maritime 1.18 in the Salish Sea region, dry days can clear to blue sky with a real sun, sunlight and shadows (Light screen: Sunlight, Sun Shadows, Shadow Quality, Shadow Distance). Southeast Alaska stays gray.
+
 v23.1: No high wispy clouds on fully sunny days.
+
 v23.2: Partly sunny days: blue sky with only high wispy clouds, no low ones.
+
 v23.3: Softer, lighter shadows on partly sunny days.
+
 v23.4: No white static over the far sea when flying at scud height in rain.
+
 v23.5: Fixed white static over unexplored sea past the loaded world (far land).
+
 v23.6: On sunny days a squall brings its own full storm cloud.
+
 v24.0: Marine layer fog (Realistic Weather and Maritime 1.20 California Coast): thick gray fog from dusk through the morning, burning off to sun.
+
 v24.1: No puddles in snowy places, and never on snow or ice.
+
 v24.2: Dry regions (Realistic Weather and Maritime 1.24: Perth, Arizona Monsoon, Atacama, Mediterranean Summer, Mojave) turn the grass summer-dry and brown.
+
 v24.3: Troubleshooting: Debug View "Squall footprint" paints where the squalls are onto the ground.
+
 v24.4: Squalls and the far land stay in the right place far from 0,0 (past 30,000 blocks Iris shifts its camera position; needs Realistic Weather and Maritime 1.25.1).
+
 v24.5: Stained glass fades into fog and squall rain with distance instead of showing through it.
+
 v24.6: Squall position fix reworked (needs Realistic Weather and Maritime 1.26.1). Squall footprint debug view adds check boxes at the top: the mod vs the shader where you stand.
+
 v24.7: Indoors, the rain haze, squall downpour, marine layer and morning fog stay outside (by sky light).
+
 v24.8: Under a roof (glass counts; needs Realistic Weather and Maritime 1.27.0), your room stays clear of the weather fog even with sky light coming in.
+
 v24.9: Troubleshooting: Debug View "Indoors check".
+
 v25.0: A lantern in your hand lights the area around you, flickering (needs Realistic Weather and Maritime 1.28.0).
+
 v25.1: Fog follows the Realistic Weather and Maritime region (needs 1.30.0): no fog in the deserts, a little morning fog in Mediterranean Summer.
+
 v25.2: Stars, the Milky Way and the aurora on clear nights (City Glow washes the stars out; the aurora needs Realistic Weather and Maritime 1.34.0).
+
 v25.3: The night sky 30% brighter.
+
 v25.4: Star brightness follows the region's humidity (needs Realistic Weather and Maritime 1.34.1).
+
 v25.5: Settings text names the mod by its new name, Realistic Weather and Maritime (it was Puget Drizzle).
+
 v25.6: With Realistic Weather and Maritime 1.1, rain or snow (and so puddles and rain rings) follows its temperature: snow below 32°F.
 v25.7: Released into the public domain under CC0 1.0.
+v25.8: New defaults: Cloud Coverage 0.50, Cloud Darkness 1.6, Scud Clouds 1.0, Squall Drama 2.0, Film Grain off, Vignette 1.5.

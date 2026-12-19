@@ -32,9 +32,6 @@ and fog, all driven by real climate normals.
 <img width="1920" height="1014" alt="2026-12-19_05 30 52" src="https://github.com/user-attachments/assets/05abaed5-0a7e-4bd2-810c-9958660df40a" />
 <img width="1920" height="1014" alt="2026-12-19_05 36 09" src="https://github.com/user-attachments/assets/a3168e5b-031f-48b6-9c6a-8ef88436186a" />
 <img width="1920" height="1014" alt="2026-12-19_05 35 25" src="https://github.com/user-attachments/assets/a0a5f7f1-e9eb-4f54-b36d-a708d32674f4" />
-<img width="1920" height="1014" alt="2026-12-19_05 50 06" src="https://github.com/user-attachments/assets/12f22162-7ed1-4cdc-bd03-e264f30425bd" />
-<img width="1920" height="1014" alt="2026-12-19_05 45 27" src="https://github.com/user-attachments/assets/93e78ae7-781a-490a-87eb-441e9550f08d" />
-<img width="1920" height="1014" alt="2026-12-19_05 41 43" src="https://github.com/user-attachments/assets/325076ae-bbe6-4fac-b2e4-a33acfef8e90" />
 
 
 

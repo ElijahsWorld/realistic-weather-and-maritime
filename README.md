@@ -14,6 +14,7 @@ and fog, all driven by real climate normals.
 <img width="1920" height="1014" alt="2026-12-19_05 50 06" src="https://github.com/user-attachments/assets/acd0ad65-887c-441e-a5fd-4c25d3cea79a" />
 <img width="1920" height="1014" alt="2026-12-19_05 45 27" src="https://github.com/user-attachments/assets/94c7e269-3583-42d3-b97e-3e8d739c94e4" />
 <img width="1920" height="1014" alt="2026-12-19_05 41 43" src="https://github.com/user-attachments/assets/8a719027-3cc5-4302-b8b4-f4db320caa57" />
+<img width="1920" height="1014" alt="2026-12-19_05 36 09" src="https://github.com/user-attachments/assets/a3168e5b-031f-48b6-9c6a-8ef88436186a" />
 <img width="1920" height="1014" alt="2026-12-16_20 31 27" src="https://github.com/user-attachments/assets/fb943636-695c-48b8-adcb-bc70601d7f30" />
 <img width="1920" height="1014" alt="2026-12-17_17 50 47" src="https://github.com/user-attachments/assets/dda65f0c-4c40-4755-8c9b-c33d4881a880" />
 <img width="1920" height="1014" alt="2026-12-17_01 05 55" src="https://github.com/user-attachments/assets/ed4dc85e-e6e7-427c-ad60-cf2afd3b4482" />
@@ -30,10 +31,6 @@ and fog, all driven by real climate normals.
 <img width="1920" height="1014" alt="2026-12-19_05 24 42" src="https://github.com/user-attachments/assets/70fa2be0-7946-4cd4-88d9-e906dacc97f3" />
 <img width="1920" height="1014" alt="2026-12-19_05 56 46" src="https://github.com/user-attachments/assets/a35f7317-7b1f-4d2f-bd22-d8743d6ba521" />
 <img width="1920" height="1014" alt="2026-12-19_05 30 52" src="https://github.com/user-attachments/assets/05abaed5-0a7e-4bd2-810c-9958660df40a" />
-<img width="1920" height="1014" alt="2026-12-19_05 36 09" src="https://github.com/user-attachments/assets/a3168e5b-031f-48b6-9c6a-8ef88436186a" />
-<img width="1920" height="1014" alt="2026-12-19_05 35 25" src="https://github.com/user-attachments/assets/a0a5f7f1-e9eb-4f54-b36d-a708d32674f4" />
-
-
 
 
 
